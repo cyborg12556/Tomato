@@ -1,0 +1,119 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.ad-container {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.ad-container:hover {
+    transform: translateY(-5px);
+}
+
+.ad-header {
+    background-color: #4CAF50; /* Green */
+    color: white;
+    padding: 30px 20px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.ad-header h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.ad-header h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.4em;
+    font-weight: 600;
+    margin: 0;
+}
+
+.ad-content {
+    padding: 30px;
+    color: #333;
+}
+
+.ad-content p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.ad-content ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.ad-content ul li {
+    background-color: #e8f5e9; /* Light green */
+    margin: 8px 0;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 1em;
+    color: #2e7d32; /* Darker green */
+    font-weight: 500;
+    text-align: left;
+    display: flex;
+    align-items: center;
+}
+
+.ad-content ul li::before {
+    content: '✓';
+    color: #4CAF50;
+    font-weight: bold;
+    margin-right: 10px;
+    font-size: 1.2em;
+}
+
+.call-to-action {
+    background-color: #FFC107; /* Amber */
+    color: #333;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.call-to-action:hover {
+    background-color: #FFA000; /* Darker Amber */
+    transform: scale(1.05);
+}
+
+.ad-footer {
+    background-color: #f7f7f7;
+    padding: 20px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    color: #555;
+    font-size: 0.9em;
+}
+
+.ad-footer p {
+    margin: 0;
+    font-weight: bold;
+}
